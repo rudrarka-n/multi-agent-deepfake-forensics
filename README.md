@@ -6,7 +6,7 @@ TrustSphere AI takes an **image**, decides whether it is authentic or manipulate
 result as a tamper-evident **evidence report**: SHA-256 hash, Ed25519 signature, chain of custody, optional
 Polygon Amoy anchor, and a PDF with the heatmaps.
 
-> College project (VIT). Image-only: the earlier audio and document branches were dropped on purpose.
+> College project (VIT) among teammates Divyansh Gupta, Shubham Raj, Rudrarka Nath. Image-only: the earlier audio and document branches were dropped on purpose.
 > A full web app (upload, live analysis, reports, history, evidence verification) is served by the backend at `/app/`.
 
 ---
