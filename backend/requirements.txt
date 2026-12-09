@@ -1,0 +1,33 @@
+fastapi
+uvicorn[standard]
+celery[redis]
+redis==6.4.0
+sqlalchemy
+alembic
+psycopg2-binary
+python-dotenv
+python-multipart
+aiofiles
+requests
+
+# Phase 3 — forensic agents
+pillow
+opencv-python
+numpy
+scipy
+exifread
+torch
+transformers
+
+# Phase 5 — security layer
+c2pa-python
+cryptography
+web3
+py-solc-x
+invisible-watermark
+PyWavelets
+
+# Phase 6 — XAI + legal PDF
+grad-cam
+matplotlib
+reportlab
